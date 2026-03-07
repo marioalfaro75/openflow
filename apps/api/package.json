@@ -1,0 +1,37 @@
+{
+  "name": "@openflow/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.lib.json",
+    "test": "vitest run",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "@fastify/cors": "^11.0.0",
+    "@fastify/swagger": "^9.0.0",
+    "@fastify/swagger-ui": "^5.0.0",
+    "@fastify/sensible": "^6.0.0",
+    "@openflow/db": "workspace:*",
+    "@openflow/auth": "workspace:*",
+    "@openflow/cache": "workspace:*",
+    "@openflow/telemetry": "workspace:*",
+    "@openflow/record-service": "workspace:*",
+    "@openflow/incident-service": "workspace:*",
+    "@openflow/cmdb-service": "workspace:*",
+    "@openflow/knowledge-service": "workspace:*",
+    "@openflow/notification-service": "workspace:*",
+    "@openflow/workflow-service": "workspace:*",
+    "drizzle-orm": "^0.44.0",
+    "postgres": "^3.4.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@openflow/worker",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.lib.json"
+  },
+  "dependencies": {
+    "@openflow/db": "workspace:*",
+    "@openflow/messaging": "workspace:*",
+    "@openflow/notification-service": "workspace:*",
+    "@openflow/workflow-service": "workspace:*",
+    "@openflow/telemetry": "workspace:*",
+    "drizzle-orm": "^0.44.0",
+    "postgres": "^3.4.0",
+    "nats": "^2.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0"
+  }
+}

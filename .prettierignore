@@ -1,0 +1,6 @@
+dist
+node_modules
+.nx
+pnpm-lock.yaml
+coverage
+*.min.js
